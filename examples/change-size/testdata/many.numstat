@@ -1,0 +1,10 @@
+3	1	src/a.py
+40	10	src/billing/invoice.py
+not a numstat line
+20	30	src/billing/tax.py
+500	0	vendor/lib/thing.js
+7	0	tests/test_a.py
+2	2	src/b.py
+90	5	web/app.min.js
+0	4	src/c.py
+1	0	README.md

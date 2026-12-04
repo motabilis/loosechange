@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Tyler Jensen
+#
+# Sample workflow: report change size and a suggested risk tier on pull requests.
+# Copy to .github/workflows/ in your repository, copy the two scripts it calls,
+# and adjust the paths and thresholds. It reports and does not block.
+name: change-checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Change size
+        run: |
+          python tools/change_size.py \
+            --base "origin/${{ github.base_ref }}" \
+            --max-lines 400 --max-files 15 >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Suggested risk tier
+        run: |
+          git diff --name-only "origin/${{ github.base_ref }}...HEAD" \
+            | python tools/risk_tier.py --rules tools/risk-rules.json >> "$GITHUB_STEP_SUMMARY"

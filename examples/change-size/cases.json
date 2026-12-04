@@ -1,0 +1,98 @@
+[
+  {
+    "name": "under the tripwire",
+    "options": {
+      "numstat": "testdata/basic.numstat"
+    },
+    "stdout": "Change size: 22 lines in 3 files (tripwire: 400 lines, 15 files)\n      12  src/app.py\n      10  docs/readme.md\n       0  logo.png\nNot counted: 1 generated or lock file(s)\n",
+    "exit": 0
+  },
+  {
+    "name": "over the line tripwire reports and exits 0",
+    "options": {
+      "numstat": "testdata/basic.numstat",
+      "max-lines": 20
+    },
+    "stdout": "Change size: 22 lines in 3 files (tripwire: 20 lines, 15 files)\n      12  src/app.py\n      10  docs/readme.md\n       0  logo.png\nNot counted: 1 generated or lock file(s)\nThis change is larger than the team's tripwire. Could it be split? If not, say why in the description and tell the reviewer where to look.\n",
+    "exit": 0
+  },
+  {
+    "name": "strict exits 1 when over",
+    "options": {
+      "numstat": "testdata/basic.numstat",
+      "max-lines": 20,
+      "strict": true
+    },
+    "stdout": "Change size: 22 lines in 3 files (tripwire: 20 lines, 15 files)\n      12  src/app.py\n      10  docs/readme.md\n       0  logo.png\nNot counted: 1 generated or lock file(s)\nThis change is larger than the team's tripwire. Could it be split? If not, say why in the description and tell the reviewer where to look.\n",
+    "exit": 1
+  },
+  {
+    "name": "strict exits 1 when over the file tripwire",
+    "options": {
+      "numstat": "testdata/basic.numstat",
+      "max-files": 2,
+      "strict": true
+    },
+    "stdout": "Change size: 22 lines in 3 files (tripwire: 400 lines, 2 files)\n      12  src/app.py\n      10  docs/readme.md\n       0  logo.png\nNot counted: 1 generated or lock file(s)\nThis change is larger than the team's tripwire. Could it be split? If not, say why in the description and tell the reviewer where to look.\n",
+    "exit": 1
+  },
+  {
+    "name": "a change exactly at the tripwire is not over",
+    "options": {
+      "numstat": "testdata/basic.numstat",
+      "max-lines": 22,
+      "max-files": 3,
+      "strict": true
+    },
+    "stdout": "Change size: 22 lines in 3 files (tripwire: 22 lines, 3 files)\n      12  src/app.py\n      10  docs/readme.md\n       0  logo.png\nNot counted: 1 generated or lock file(s)\n",
+    "exit": 0
+  },
+  {
+    "name": "extra ignore patterns",
+    "options": {
+      "numstat": "testdata/basic.numstat",
+      "ignore": [
+        "docs/*",
+        "*.png"
+      ]
+    },
+    "stdout": "Change size: 12 lines in 1 files (tripwire: 400 lines, 15 files)\n      12  src/app.py\nNot counted: 3 generated or lock file(s)\n",
+    "exit": 0
+  },
+  {
+    "name": "top five by size, ties in input order, malformed lines skipped",
+    "options": {
+      "numstat": "testdata/many.numstat"
+    },
+    "stdout": "Change size: 120 lines in 7 files (tripwire: 400 lines, 15 files)\n      50  src/billing/invoice.py\n      50  src/billing/tax.py\n       7  tests/test_a.py\n       4  src/a.py\n       4  src/b.py\nNot counted: 2 generated or lock file(s)\n",
+    "exit": 0
+  },
+  {
+    "name": "question mark matches one character",
+    "options": {
+      "numstat": "testdata/many.numstat",
+      "ignore": [
+        "src/?.py"
+      ]
+    },
+    "stdout": "Change size: 108 lines in 4 files (tripwire: 400 lines, 15 files)\n      50  src/billing/invoice.py\n      50  src/billing/tax.py\n       7  tests/test_a.py\n       1  README.md\nNot counted: 5 generated or lock file(s)\n",
+    "exit": 0
+  },
+  {
+    "name": "numstat from standard input",
+    "options": {
+      "numstat": "-"
+    },
+    "stdin": "1\t2\ta.txt\n",
+    "stdout": "Change size: 3 lines in 1 files (tripwire: 400 lines, 15 files)\n       3  a.txt\n",
+    "exit": 0
+  },
+  {
+    "name": "unreadable numstat file exits 2",
+    "options": {
+      "numstat": "testdata/missing.numstat"
+    },
+    "stdout": "",
+    "exit": 2
+  }
+]

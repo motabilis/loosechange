@@ -1,0 +1,7 @@
+[
+  { "name": "Daily stand-up", "minutes": 15, "people": 7, "per_week": 5, "purpose": "Surface blockers" },
+  { "name": "Sprint planning", "minutes": 120, "people": 7, "per_week": 0.5, "purpose": "Agree what to work on next" },
+  { "name": "Backlog refinement", "minutes": 60, "people": 7, "per_week": 1, "purpose": "" },
+  { "name": "Sprint review", "minutes": 60, "people": 9, "per_week": 0.5, "purpose": "Show stakeholders the result" },
+  { "name": "Retrospective", "minutes": 60, "people": 7, "per_week": 0.5, "purpose": "Improve how the team works" }
+]

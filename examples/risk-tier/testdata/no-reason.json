@@ -1,0 +1,7 @@
+{
+  "default": "low",
+  "rules": [
+    { "pattern": "src/*", "tier": "medium" },
+    { "pattern": "src/core/?.py", "tier": "high" }
+  ]
+}

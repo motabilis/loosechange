@@ -1,0 +1,3 @@
+default	low
+medium	src/*
+high	src/core/?.py

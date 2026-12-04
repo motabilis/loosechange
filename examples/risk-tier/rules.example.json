@@ -1,0 +1,13 @@
+{
+  "default": "medium",
+  "rules": [
+    { "pattern": "docs/*", "tier": "low", "reason": "documentation" },
+    { "pattern": "*.md", "tier": "low", "reason": "documentation" },
+    { "pattern": "tools/*", "tier": "low", "reason": "internal tooling" },
+    { "pattern": "src/auth/*", "tier": "high", "reason": "authentication and authorization" },
+    { "pattern": "src/payments/*", "tier": "high", "reason": "moves money" },
+    { "pattern": "migrations/*", "tier": "high", "reason": "data migration" },
+    { "pattern": "infra/*", "tier": "high", "reason": "infrastructure" },
+    { "pattern": "api/public/*", "tier": "high", "reason": "public interface" }
+  ]
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "name": "highest tier of any path wins",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "paths": [
+      "docs/guide.md",
+      "src/reports/summary.py",
+      "src/payments/refund.py"
+    ],
+    "stdout": "Suggested risk tier: high\n  high   src/payments/refund.py  (moves money)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "paths from standard input",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "stdin": "src/payments/refund.py\ndocs/a.md\n",
+    "stdout": "Suggested risk tier: high\n  high   src/payments/refund.py  (moves money)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "documentation only is low",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "paths": [
+      "README.md",
+      "docs/a.md"
+    ],
+    "stdout": "Suggested risk tier: low\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "unmatched path gets the default",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "paths": [
+      "src/reports/summary.py",
+      "docs/a.md"
+    ],
+    "stdout": "Suggested risk tier: medium\n  medium src/reports/summary.py  (no rule matched)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "highest matching rule wins for one path",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "paths": [
+      "src/auth/NOTES.md"
+    ],
+    "stdout": "Suggested risk tier: high\n  high   src/auth/NOTES.md  (authentication and authorization)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "backslashes are normalized",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "paths": [
+      "src\\auth\\login.py"
+    ],
+    "stdout": "Suggested risk tier: high\n  high   src/auth/login.py  (authentication and authorization)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "every path at the overall tier is listed in order",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "paths": [
+      "infra/main.tf",
+      "docs/a.md",
+      "migrations/0042.sql",
+      "src/x.py"
+    ],
+    "stdout": "Suggested risk tier: high\n  high   infra/main.tf  (infrastructure)\n  high   migrations/0042.sql  (data migration)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "blank lines are skipped and no paths is low",
+    "options": {
+      "rules": "rules.example.json"
+    },
+    "stdin": "\n  \n",
+    "stdout": "Suggested risk tier: low\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "rule without a reason, and question mark",
+    "options": {
+      "rules": "testdata/no-reason.json"
+    },
+    "paths": [
+      "src/core/a.py",
+      "src/core/ab.py",
+      "notes.txt"
+    ],
+    "stdout": "Suggested risk tier: high\n  high   src/core/a.py  (matches src/core/?.py)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "rule without a reason at medium",
+    "options": {
+      "rules": "testdata/no-reason.json"
+    },
+    "paths": [
+      "src/core/ab.py",
+      "notes.txt"
+    ],
+    "stdout": "Suggested risk tier: medium\n  medium src/core/ab.py  (matches src/*)\nThe owner proposes the tier. A reviewer may raise it.\n",
+    "exit": 0
+  },
+  {
+    "name": "unknown tier exits 2",
+    "options": {
+      "rules": "testdata/bad-tier.json"
+    },
+    "paths": [
+      "a.py"
+    ],
+    "stdout": "",
+    "exit": 2
+  },
+  {
+    "name": "missing rules file exits 2",
+    "options": {
+      "rules": "testdata/missing.json"
+    },
+    "paths": [
+      "a.py"
+    ],
+    "stdout": "",
+    "exit": 2
+  }
+]

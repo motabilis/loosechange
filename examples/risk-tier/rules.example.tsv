@@ -1,0 +1,11 @@
+# Rules for the Bash port: tier, pattern, reason, separated by tabs.
+# Same rules as rules.example.json.
+default	medium
+low	docs/*	documentation
+low	*.md	documentation
+low	tools/*	internal tooling
+high	src/auth/*	authentication and authorization
+high	src/payments/*	moves money
+high	migrations/*	data migration
+high	infra/*	infrastructure
+high	api/public/*	public interface

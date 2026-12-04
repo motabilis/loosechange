@@ -1,0 +1,14 @@
+need,started,finished
+Support can see which export failed,2026-09-01,2026-09-04
+Support can see why an export failed,2026-09-07,2026-09-09
+Exports retry once on timeout,2026-09-10,2026-09-18
+Admin export list loads in under a second,2026-09-21,2026-09-23
+Customers can pick a date range,2026-09-24,2026-10-08
+Failed exports page the on-call engineer,2026-10-12,2026-10-14
+Exports include archived accounts,2026-10-15,2026-10-21
+Support can re-run one export,2026-10-22,2026-10-27
+Export files are named by date,2026-10-28,2026-10-29
+Large exports no longer time out,2026-11-02,2026-11-13
+Customers are emailed when an export is ready,2026-11-16,2026-11-20
+Finance can export by cost center,2026-11-19,
+Exports honour the account time zone,2026-12-01,
