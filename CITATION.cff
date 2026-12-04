@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or adapt this work, please cite it as below."
+title: "Carta Motabilis: The Loose Change Declaration"
+abstract: "A charter for software development in the Age of AI."
+type: generic
+authors:
+  - family-names: Jensen
+    given-names: Tyler
+repository-code: "https://github.com/motabilis/loosechange"
+url: "https://github.com/motabilis/loosechange"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - software development
+  - agile
+  - AI coding agents
+  - engineering practice
