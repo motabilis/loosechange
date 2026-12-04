@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="t d">
+<title id="t">Loose Change</title>
+<desc id="d">A copper coin marked LC.</desc>
+<circle cx="60" cy="60" r="56" fill="#B4622D"/>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#8A4A22" stroke-width="4"/>
+<circle cx="60" cy="60" r="45" fill="none" stroke="#E0B48F" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="60" y="76" text-anchor="middle" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#FFFFFF">LC</text>
+</svg>

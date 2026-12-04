@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" role="img" aria-labelledby="t d">
+<title id="t">The Loose Change loop</title>
+<desc id="d">Four steps in a cycle: begin with a need, make the smallest useful change, examine the result, move with the evidence. Four conditions surround it: name the owner, coordinate with purpose, respect human capacity, revise the method.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2F6F73"/></marker></defs>
+<rect width="960" height="590" rx="12" fill="#F1F4F5"/>
+<text x="42" y="48" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#1B2A33">The Loose Change loop</text>
+<path d="M625 120 Q760 120 760 222" fill="none" stroke="#2F6F73" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M760 312 Q760 420 631 420" fill="none" stroke="#2F6F73" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M335 420 Q200 420 200 318" fill="none" stroke="#2F6F73" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M200 228 Q200 120 329 120" fill="none" stroke="#2F6F73" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="335" y="78" width="290" height="84" rx="10" fill="#FFFFFF" stroke="#A9B8BF" stroke-width="1.5"/>
+<text x="480" y="102" text-anchor="middle" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#B4622D">I</text>
+<text x="480" y="124" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B2A33">Begin with a need</text>
+<text x="480" y="146" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4A5F6A">Who has what problem?</text>
+<rect x="615" y="228" width="290" height="84" rx="10" fill="#FFFFFF" stroke="#A9B8BF" stroke-width="1.5"/>
+<text x="760" y="252" text-anchor="middle" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#B4622D">II</text>
+<text x="760" y="274" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B2A33">Make the smallest useful change</text>
+<text x="760" y="296" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4A5F6A">Understandable, testable, reviewable</text>
+<rect x="335" y="378" width="290" height="84" rx="10" fill="#FFFFFF" stroke="#A9B8BF" stroke-width="1.5"/>
+<text x="480" y="402" text-anchor="middle" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#B4622D">III</text>
+<text x="480" y="424" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B2A33">Examine the result</text>
+<text x="480" y="446" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4A5F6A">Behavior, architectural fit, usefulness</text>
+<rect x="55" y="228" width="290" height="84" rx="10" fill="#FFFFFF" stroke="#A9B8BF" stroke-width="1.5"/>
+<text x="200" y="252" text-anchor="middle" font-family="Cambria, Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#B4622D">IV</text>
+<text x="200" y="274" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B2A33">Move with the evidence</text>
+<text x="200" y="296" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4A5F6A">Continue, redirect, pause, or stop</text>
+<circle cx="480" cy="270" r="50" fill="#B4622D"/>
+<circle cx="480" cy="270" r="50" fill="none" stroke="#8A4A22" stroke-width="3"/>
+<circle cx="480" cy="270" r="40" fill="none" stroke="#E0B48F" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="480" y="266" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">one change</text>
+<text x="480" y="283" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">at a time</text>
+<text x="42" y="500" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#B4622D">CONDITIONS THAT KEEP THE LOOP HONEST</text>
+<rect x="42" y="514" width="210" height="44" rx="22" fill="#1B2A33"/>
+<text x="147" y="541" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF"><tspan fill="#E0B48F" font-weight="700">V</tspan>  Name the owner</text>
+<rect x="264" y="514" width="210" height="44" rx="22" fill="#1B2A33"/>
+<text x="369" y="541" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF"><tspan fill="#E0B48F" font-weight="700">VI</tspan>  Coordinate with purpose</text>
+<rect x="486" y="514" width="210" height="44" rx="22" fill="#1B2A33"/>
+<text x="591" y="541" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF"><tspan fill="#E0B48F" font-weight="700">VII</tspan>  Respect human capacity</text>
+<rect x="708" y="514" width="210" height="44" rx="22" fill="#1B2A33"/>
+<text x="813" y="541" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF"><tspan fill="#E0B48F" font-weight="700">VIII</tspan>  Revise the method</text>
+
+</svg>

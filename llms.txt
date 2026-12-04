@@ -1,0 +1,69 @@
+# Loose Change
+
+> Loose Change is a charter for software development in the Age of AI, by Tyler Jensen. Its declaration, the Carta Motabilis, sets out four values and eight principles built on one discipline: make the smallest useful change, examine the result, and let the evidence decide the next change. Assumptions are held loosely; engineering standards are held firmly. It is a charter, not a process: it has no required roles, ceremonies, or calendar.
+
+The charter text is canonical. All other documents are supporting practice and opinion. Documents are licensed CC BY 4.0; code samples are MIT. Copyright 2026 Tyler Jensen.
+
+## Charter
+
+- [Carta Motabilis](charter/carta-motabilis.md): The canonical declaration. Read this first.
+- [About the charter](charter/README.md): Source files, how to read it, how it changes.
+
+## Core ideas
+
+- [The argument](docs/the-argument.md): Why AI coding agents change what a development method should optimize for, and why Scrum's calendar no longer fits.
+- [Values](docs/values.md): The four values and what each one rules out.
+- [The loop](docs/practices/the-loop.md): Need, smallest useful change, examine, move with the evidence.
+- [Glossary](docs/glossary.md): Terms as this repository uses them.
+
+## Principles
+
+- [I. Begin with a need](docs/principles/01-begin-with-a-need.md)
+- [II. Make the smallest useful change](docs/principles/02-make-the-smallest-useful-change.md)
+- [III. Examine the result](docs/principles/03-examine-the-result.md)
+- [IV. Move with the evidence](docs/principles/04-move-with-the-evidence.md)
+- [V. Name the owner](docs/principles/05-name-the-owner.md)
+- [VI. Coordinate with purpose](docs/principles/06-coordinate-with-purpose.md)
+- [VII. Respect human capacity](docs/principles/07-respect-human-capacity.md)
+- [VIII. Revise the method](docs/principles/08-revise-the-method.md)
+
+## Practices
+
+- [Small changes](docs/practices/small-changes.md): How to slice work so each change is useful and reviewable.
+- [Review matched to risk](docs/practices/review-and-risk.md): Deciding how much testing and review a change deserves.
+- [Working with AI agents](docs/practices/working-with-ai-agents.md): Ownership, verification, and pace when agents write code.
+- [Coordination without ceremony](docs/practices/coordination.md): Sharing intent, dependencies, and decisions; auditing meetings.
+- [Sustainable pace](docs/practices/sustainable-pace.md): Treating human attention as the limiting resource.
+- [Revising the method](docs/practices/revising-the-method.md): Changing how the team works as a small, examined change.
+
+## Guides
+
+- [Getting started](docs/guides/getting-started.md): A first two weeks for one team.
+- [Moving from Scrum](docs/guides/moving-from-scrum.md): What each Scrum element was for and what to do with it.
+- [For leaders](docs/guides/for-leaders.md): What changes for the people who fund and direct the work.
+- [Anti-patterns](docs/guides/anti-patterns.md): Ways teams get Loose Change wrong.
+- [FAQ](docs/guides/faq.md)
+
+## Templates
+
+- [Change brief](templates/change-brief.md)
+- [Evidence note](templates/evidence-note.md)
+- [Decision record](templates/decision-record.md)
+- [Ceremony audit](templates/ceremony-audit.md)
+- [Method revision](templates/method-revision.md)
+- [Adoption charter](templates/adoption-charter.md)
+
+## Optional
+
+- [Book outline](docs/book/README.md): Working outline for The New Agile: Loose Change.
+- [Diagrams](docs/diagrams.md): Mermaid sources and SVG diagrams.
+- [Examples](examples/README.md): Index of code samples and worked examples.
+- [A worked pass through the loop](examples/worked-loop/README.md): One invented need followed through a change, a change of direction, and a decision to stop.
+- [Agent instructions](examples/agent-instructions/README.md): Sample AGENTS.md and CLAUDE.md for working under the charter.
+- [Agent skills](examples/agent-skills/README.md): Five sample skills: change brief, smallest useful change, examine change, owner handoff, revise the method.
+- [change-size](examples/change-size/README.md) and [risk-tier](examples/risk-tier/README.md): Size and risk prompts for a change, each in seven languages: Python, TypeScript, C#, Go, Rust, Bash, and PowerShell.
+- [github-actions](examples/github-actions/README.md): A sample workflow that runs change-size and risk-tier on pull requests.
+- [brief-check](examples/brief-check/README.md), [review-queue](examples/review-queue/README.md), [revision-due](examples/revision-due/README.md), [forecast](examples/forecast/README.md), [ceremony-cost](examples/ceremony-cost/README.md): Python tools for ownership, review load, method revisions, forecasting, and meeting cost.
+- [Licensing](LICENSING.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md): How to report a vulnerability in the code samples, scripts, or workflows.
